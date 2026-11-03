@@ -116,10 +116,10 @@ window.LRAI = {
     on: true,
     tag: "Launch partners",
     line: "We're choosing three Lakes Region businesses to launch with. Each one gets the AI Readiness Check free, and we stay with you the whole way.",
-    note: "Apply by October 31",
+    note: "Apply by December 31",
     flag: "Free for 3 launch partners",
     link: "apply.html",
-    ends: "2026-10-31T23:59:59-04:00",
+    ends: "2026-12-31T23:59:59-04:00",
     photo: "owl"
   },
 
