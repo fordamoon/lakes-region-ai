@@ -33,7 +33,7 @@ window.LRAI = {
   /* The talking owl on the home page.
      endpoint: the Cloudflare Worker address once it's deployed (see 02 WEBSITE/owl-worker/README.md).
        Leave it "" and the owl runs a short scripted demo instead of its full brain.
-     voice: "cloned" uses the visitor's built-in voice; "cloned" uses the voice set up in the Worker (ElevenLabs). */
+     voice: "browser" uses the visitor's built-in voice; "cloned" uses the voice set up in the Worker (ElevenLabs). */
   owl: {
     endpoint: "https://lrai-owl.lrai-owl-worker.workers.dev",
     voice: "cloned",
