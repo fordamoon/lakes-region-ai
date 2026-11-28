@@ -37,8 +37,8 @@ window.LRAI = {
   owl: {
     endpoint: "https://lrai-owl.lrai-owl-worker.workers.dev",
     voice: "cloned",
-    greeting: "Hi there, I'm the Lakes Region AI owl. An agent like me can answer your business's phone, texts and website. Ask me anything, or tell me what kind of business you run and I'll show you how I'd answer for it.",
-    spokenGreeting: "Hi there, I'm the Lakes Region AI owl. What can I help you with?",
+    greeting: "Hi, I'm the AI version of Matt Alighieri, owner of Lakes Region AI, speaking in Matt's own voice. I'd love to show you what an agent like me can do for a business like yours. Tell me what kind of business you run, or ask me anything.",
+    spokenGreeting: "Hi, I'm the AI version of Matt Alighieri, owner of Lakes Region AI. I'd love to show you what an agent like me could do for a business like yours. What kind of business do you run?",
     idleLine: "Tap to talk, or type below.",
     suggestions: [
       "What do you do?",
