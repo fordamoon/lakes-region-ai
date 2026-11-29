@@ -132,7 +132,7 @@ body.owl-page{background:
 .owl-h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,5vw,52px);line-height:1.08;letter-spacing:-.015em;
   color:var(--on-dark);margin:clamp(18px,4vh,40px) auto 14px;max-width:16ch}
 .owl-h1 em{font-style:normal;color:var(--flame)}
-.owl-sub{font-family:var(--body);font-size:clamp(17px,2.2vw,20px);line-height:1.55;color:var(--on-dark-soft);margin:0 auto;max-width:40ch}
+.owl-sub{font-family:var(--body);font-size:clamp(17px,2.2vw,20px);line-height:1.55;color:var(--on-dark-soft);margin:0 auto;max-width:52ch}
 
 .owl-wrap{position:relative;margin:clamp(18px,4vh,36px) auto 4px;display:grid;place-items:center}
 .owl-wrap::before{content:"";position:absolute;inset:-8% -30%;border-radius:50%;z-index:0;
