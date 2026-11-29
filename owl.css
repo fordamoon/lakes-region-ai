@@ -116,36 +116,88 @@ a.owl-call:hover{color:var(--on-dark)}
   .owl-talk.on,.owl,.owl .lid,.owl-wrap.thinking .owl,.owl-wrap.talking .owl .jaw,.owl-wrap.listening .owl .glow,.msg.typing span{animation:none}
 }
 
-/* ---------- Homepage v2 (2026-11-29): the illustrated owl on top, one short strip below ---------- */
-.owl-nav{display:flex;align-items:center;gap:clamp(12px,2.4vw,26px)}
-.owl-nav a:not(.btn):not(.owl-call){font-family:var(--display);font-weight:600;font-size:15px;color:var(--on-dark);text-decoration:none}
-.owl-nav a:not(.btn):not(.owl-call):hover{text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--flame)}
-.owl-h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,4.4vw,42px);line-height:1.12;letter-spacing:-.01em;
-  text-align:center;color:var(--on-dark);margin:clamp(6px,2vh,22px) 0 8px;max-width:20ch}
-.owl-sub{font-family:var(--body);font-size:clamp(16px,2vw,19px);line-height:1.5;text-align:center;color:var(--on-dark-soft);margin:0 0 14px;max-width:46ch}
-.owl-art{width:clamp(130px,24vh,210px);border-radius:24px;box-shadow:0 14px 40px -14px rgba(0,0,0,.6);
-  transition:box-shadow .3s ease}
-.owl-wrap.listening .owl-art{box-shadow:0 0 0 4px var(--flame),0 0 34px rgba(255,177,98,.55);animation:owl-bob 5s ease-in-out infinite}
-.owl-wrap.talking .owl-art{box-shadow:0 0 0 3px rgba(255,177,98,.8),0 0 28px rgba(255,177,98,.35);animation:owl-speak .5s ease-in-out infinite alternate}
-@keyframes owl-speak{from{transform:scale(1)}to{transform:scale(1.025)}}
-.owl-page .owl-box{flex:none}
-.owl-page .owl-log{max-height:46vh;min-height:150px}
-
-.owl-what{width:100%;max-width:960px;margin:28px auto 12px;padding:0 16px;text-align:center}
-.owl-three{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.owl-three li{background:rgba(44,59,77,.55);border:1px solid rgba(246,242,234,.08);border-radius:18px;padding:20px 18px;text-align:left}
-.owl-three b{display:block;font-family:var(--display);font-weight:700;font-size:19px;color:var(--flame);margin-bottom:6px}
-.owl-three span{font-family:var(--body);font-size:16px;line-height:1.5;color:var(--on-dark)}
-.owl-where{font-family:var(--mono);font-size:13px;letter-spacing:.06em;color:var(--on-dark-soft);margin:18px 0 18px}
-
-@media (max-width:720px){.owl-three{grid-template-columns:1fr}}
-@media (max-width:560px){.owl-nav a:not(.btn):not(.owl-call){display:none}}
-@media (prefers-reduced-motion:reduce){.owl-wrap.talking .owl-art,.owl-wrap.listening .owl-art{animation:none}}
-/* The old site's graph paper (48px squares) behind the owl */
+/* ---------- Homepage v3 (2026-11-29): centered, the owl center stage, brand colors ---------- */
 body.owl-page{background:
-  radial-gradient(ellipse 70% 50% at 50% 0%,rgba(255,177,98,.10),transparent 70%),
-  linear-gradient(rgba(246,242,234,.06) 1px,transparent 1px),
-  linear-gradient(90deg,rgba(246,242,234,.06) 1px,transparent 1px),
+  radial-gradient(ellipse 60% 42% at 50% 30%,rgba(58,125,181,.28),transparent 70%),
+  radial-gradient(ellipse 40% 30% at 50% 34%,rgba(255,177,98,.16),transparent 70%),
+  linear-gradient(rgba(246,242,234,.05) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(246,242,234,.05) 1px,transparent 1px),
   var(--night);
+  background-size:auto,auto,48px 48px,48px 48px,auto}
+.owl-page .owl-top{justify-content:center;padding:22px 16px 6px}
+.owl-page .owl-top .lockup .mark{width:44px;height:44px}
+.owl-page .owl-top .lockup-name{font-size:22px}
+
+.owl-main{max-width:720px;text-align:center;padding:0 16px}
+.owl-h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,5vw,52px);line-height:1.08;letter-spacing:-.015em;
+  color:var(--on-dark);margin:clamp(18px,4vh,40px) auto 14px;max-width:16ch}
+.owl-h1 em{font-style:normal;color:var(--flame)}
+.owl-sub{font-family:var(--body);font-size:clamp(17px,2.2vw,20px);line-height:1.55;color:var(--on-dark-soft);margin:0 auto;max-width:40ch}
+
+.owl-wrap{position:relative;margin:clamp(18px,4vh,36px) auto 4px;display:grid;place-items:center}
+.owl-wrap::before{content:"";position:absolute;inset:-8% -30%;border-radius:50%;z-index:0;
+  background:radial-gradient(circle at 50% 45%,rgba(255,177,98,.30),rgba(58,125,181,.16) 45%,transparent 70%);transition:opacity .4s}
+.owl-art{position:relative;z-index:1;width:clamp(220px,30vw,330px);height:auto;border-radius:0;box-shadow:none;
+  filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.owl-wrap.listening::before{background:radial-gradient(circle at 50% 45%,rgba(255,177,98,.6),rgba(255,177,98,.12) 50%,transparent 72%);
+  animation:owl-pulse 1.4s ease-in-out infinite}
+.owl-wrap.talking::before{background:radial-gradient(circle at 50% 45%,rgba(143,192,232,.5),rgba(58,125,181,.2) 50%,transparent 72%);
+  animation:owl-pulse .9s ease-in-out infinite}
+.owl-wrap.talking .owl-art{animation:owl-speak .5s ease-in-out infinite alternate}
+@keyframes owl-speak{from{transform:scale(1)}to{transform:scale(1.02)}}
+
+.owl-page .owl-status{margin:10px 0 18px}
+.owl-page .owl-box{flex:none;text-align:left;border-color:rgba(255,177,98,.35);box-shadow:0 20px 50px -20px rgba(0,0,0,.55)}
+.owl-page .owl-log{max-height:44vh;min-height:140px}
+.owl-page .owl-chips{justify-content:center;flex-wrap:wrap;overflow:visible}
+
+.owl-what{width:100%;max-width:960px;margin:clamp(48px,9vh,96px) auto 0;padding:0 16px;text-align:center}
+.owl-what h2{max-width:none;margin-left:auto;margin-right:auto;text-align:center;font-family:var(--display);font-weight:800;font-size:clamp(24px,3.4vw,34px);color:var(--on-dark);margin-top:0;margin-bottom:10px}
+.owl-where{font-family:var(--body);font-size:18px;color:var(--on-dark-soft);margin:0 0 32px}
+.owl-three{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.owl-three li{background:rgba(44,59,77,.6);border:1px solid rgba(246,242,234,.08);border-top:4px solid var(--c);border-radius:20px;
+  padding:28px 22px 26px;text-align:center}
+.owl-three li:nth-child(1){--c:var(--flame)}
+.owl-three li:nth-child(2){--c:#8FC0E8}
+.owl-three li:nth-child(3){--c:#7FB069}
+.owl-three .ico{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 14px;border-radius:50%;
+  background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c)}
+.owl-three .ico svg{width:26px;height:26px}
+.owl-three b{display:block;font-family:var(--display);font-weight:700;font-size:21px;color:var(--c);margin-bottom:8px}
+.owl-three span{font-family:var(--body);font-size:17px;line-height:1.55;color:var(--on-dark)}
+.owl-what .btn{margin:40px auto 0}
+
+.owl-page .owl-foot{margin-top:clamp(48px,8vh,80px);padding:22px 16px 26px;border-top:1px solid rgba(246,242,234,.08)}
+
+@media (max-width:720px){.owl-three{grid-template-columns:1fr;max-width:420px;margin:0 auto}}
+@media (max-height:720px){.owl-art{width:clamp(200px,26vw,280px)}}
+@media (prefers-reduced-motion:reduce){.owl-wrap.talking .owl-art,.owl-wrap.listening::before,.owl-wrap.talking::before{animation:none}}
+
+/* ---------- Light page (2026-11-29): whitish paper background, everything else navy ---------- */
+body.owl-page{color:var(--night);background:
+  radial-gradient(ellipse 55% 40% at 50% 34%,rgba(255,177,98,.22),transparent 70%),
+  linear-gradient(rgba(27,38,50,.06) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(27,38,50,.06) 1px,transparent 1px),
+  #F3EFE7;
   background-size:auto,48px 48px,48px 48px,auto}
-.owl-art{width:clamp(150px,28vh,240px)}
+.owl-page .lockup{color:var(--night)}
+.owl-page .lockup .mark path[fill="#F6F2EA"]{fill:var(--night)}
+.owl-page .lockup-name b{color:var(--copper)}
+.owl-page .lockup-sub{color:var(--ink-soft)}
+.owl-page .owl-h1{color:var(--night)}
+.owl-page .owl-h1 em{color:var(--copper)}
+.owl-page .owl-sub{color:var(--ink-soft)}
+.owl-page .owl-wrap::before{background:radial-gradient(circle at 50% 45%,rgba(255,177,98,.30),rgba(126,149,166,.14) 45%,transparent 70%)}
+.owl-page .owl-art{filter:drop-shadow(0 16px 24px rgba(27,38,50,.25))}
+.owl-page .owl-status{color:var(--copper)}
+.owl-page .owl-box{background:var(--navy);border-color:var(--navy);box-shadow:0 24px 50px -22px rgba(27,38,50,.6)}
+.owl-page .owl-what h2{color:var(--night)}
+.owl-page .owl-where{color:var(--ink-soft)}
+.owl-page .owl-three li{background:var(--navy);border-color:var(--navy);border-top-color:var(--c);box-shadow:0 18px 40px -24px rgba(27,38,50,.6)}
+.owl-page .owl-three span{color:var(--on-dark)}
+.owl-page .btn{background:var(--night);color:var(--on-dark);box-shadow:0 12px 28px -12px rgba(27,38,50,.6)}
+.owl-page .btn:hover{background:var(--navy)}
+.owl-page .owl-foot{color:var(--ink-soft);border-top-color:rgba(27,38,50,.12)}
+.owl-page .owl-foot a{color:var(--ink-soft)}
+.owl-page .owl-foot a:hover,.owl-page .owl-foot .book{color:var(--copper)}
+.owl-page .skip{color:var(--night)}
