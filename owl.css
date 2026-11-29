@@ -201,3 +201,11 @@ body.owl-page{color:var(--night);background:
 .owl-page .owl-foot a{color:var(--ink-soft)}
 .owl-page .owl-foot a:hover,.owl-page .owl-foot .book{color:var(--copper)}
 .owl-page .skip{color:var(--night)}
+
+/* Owl fully above the fold (2026-11-29): tighter top, owl sized to the screen height */
+.owl-page .owl-top{padding:14px 16px 0}
+.owl-page .owl-h1{margin:clamp(8px,2vh,20px) auto 10px}
+.owl-page .owl-wrap{margin:clamp(10px,2.2vh,24px) auto 0}
+.owl-page .owl-art{width:auto;height:clamp(220px,calc(100vh - 372px),470px);height:clamp(220px,calc(100svh - 372px),470px);max-width:80vw}
+.owl-page .owl-status{margin:6px 0 14px}
+@media (max-width:560px){.owl-page .owl-art{height:clamp(220px,calc(100svh - 400px),420px)}}
