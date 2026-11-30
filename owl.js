@@ -266,7 +266,7 @@
     var t = text.toLowerCase();
     var A = [
       [/(price|cost|how much|expensive|cheap|afford|fee|monthly)/, "It's a monthly plan with the software included, priced to fit your business. Matt can give you a real number on a free 20-minute chat: " + D.booking],
-      [/(voice|sound like|my voice|clone|robot)/, "On the phone it speaks in your own voice, or whoever you pick to speak for the business. It always says up front that it's an AI assistant."],
+      [/(voice|sound like|my voice|clone|robot)/, "It always says up front that it's an AI. How it sounds on the phone is something to talk through with Matt on a free 20-minute chat: " + D.booking],
       [/(train|learn|website|menu|flyer|brochure|update|promotion|upc|stock|register|point of sale|pos)/, "It learns from what you've already made, like your website, menus and flyers. When you change a price or run a promotion, it keeps up, and you don't do anything different."],
       [/(report|crm|gohighlevel|ghl|lead|dashboard)/, "Every call, text and chat lands in GoHighLevel. You get the short version in real time: what people asked, what they wanted, and who needs a call back."],
       [/(phone|call|text|sms)/, "Same agent, three doors: your phone, your texts, and front and center on your website, like me. If it doesn't know something, it takes the details and passes them to you."],

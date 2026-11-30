@@ -42,7 +42,7 @@ window.LRAI = {
     idleLine: "Tap to talk, or type below.",
     suggestions: [
       "What do you do?",
-      "Can it sound like me on the phone?",
+      "Does it work on the phone and by text?",
       "How does it learn my business?",
       "Show me how you'd answer for my shop"
     ]
