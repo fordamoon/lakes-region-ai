@@ -51,11 +51,11 @@ window.LRAI = {
   /* The launch banner in the hero (the whole banner links to the application form),
      and the flag on the first plan. */
   promo: {
-    on: true,
-    tag: "Launch partners",
-    line: "We're choosing three businesses to launch the agent with. Each one gets setup free, and we stay with you the whole way.",
-    note: "Apply by December 31",
-    flag: "Free setup for 3 launch partners",
+    on: false, /* banner is not on any page right now; no dates, deadlines or prices in its words */
+    tag: "Pilot businesses",
+    line: "We're choosing a few local businesses to pilot the agent with, and we stay with you the whole way.",
+    note: "Apply to pilot with us",
+    flag: "Pilot business",
     link: "apply.html",
     ends: "2026-12-31T23:59:59-05:00",
     photo: "owl"
@@ -65,7 +65,7 @@ window.LRAI = {
      formAction: paste the form service's address here (Formspree, Basin, etc.) to receive
      answers directly. Leave it "" and the form opens a ready-to-send email to emailTo instead. */
   forms: {
-    apply:   { formAction: "", emailTo: "info@lakesregionai.com", subject: "Launch application: {business}" },
+    apply:   { formAction: "", emailTo: "info@lakesregionai.com", subject: "Pilot application: {business}" },
     contact: { formAction: "", emailTo: "info@lakesregionai.com", subject: "Website message from {name}" }
   }
 };
